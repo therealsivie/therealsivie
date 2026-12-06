@@ -1,10 +1,12 @@
 # Leonardo Sivieri
 
-Software engineer based in Brescia, Italy. I build web applications end to end - API design, data modelling, and the interfaces that sit on top of them.
+Senior software engineer based in Brescia, Italy, with eight years of building web applications end to end — from requirements with the client, through API design and data modelling, to the interfaces that sit on top.
 
-Currently at **OneAM**, working on Symfony products and the internal bundles they share: console tooling, file handling, reusable domain pieces. The framework isn't the interesting part - the constraint is. Code that several products depend on has to stay small, documented, and hard to misuse, and every shortcut you take in a shared bundle is a shortcut you take in all of them at once.
+Currently at **One AM**, building B2B products on Symfony and Vue 3/TypeScript and owning them from the first conversation with the client to release, several of them on my own. Python covers the jobs PHP is not the right tool for, such as data processing, automation scripts and integrations with external systems. Alongside that, I work on the internal bundles those products share. Code that several products depend on has to stay small, documented and hard to misuse: every shortcut in a shared bundle is a shortcut in all of them at once.
 
-Studying Computer Engineering at **Università degli Studi di Brescia**.
+Before that, seven years at **Servonet**, starting as an intern and building business applications in PHP/Laravel, with Python for data handling.
+
+Studying for an MSc in Computer Engineering at **Università degli Studi di Brescia**, alongside full-time work.
 
 ## How I work
 
@@ -21,15 +23,16 @@ The point isn't speed. It's that the failure modes of an agent are predictable, 
 
 ## Tools I reach for
 
-`PHP` · `Laravel` · `Symfony` · `Doctrine` · `TypeScript` · `Vue` · `Java` · `MySQL` · `Docker` · `Vite`
+`PHP` · `Symfony` · `Laravel` · `Doctrine` · `Python` · `TypeScript` · `Vue` · `PostgreSQL` · `MySQL` · `Docker` · `Vite`
 
-Comfortable picking up whatever a problem actually needs - the list above is where I've spent the most hours, not a boundary.
+Comfortable picking up whatever a problem actually needs — the list above is where I've spent the most hours, not a boundary.
 
 ## Upstream
 
-- [microsoft/vscode#336540](https://github.com/microsoft/vscode/issues/336540) - proposed an API for `TreeItem.command` to declare an alternative command on modifier-click, closing an asymmetry with the existing `menus` contribution point.
+- [microsoft/vscode#336540](https://github.com/microsoft/vscode/issues/336540) — proposed an API for `TreeItem.command` to declare an alternative command on modifier-click, closing an asymmetry with the existing `menus` contribution point.
 
 ## Elsewhere
 
-- LinkedIn: [leonardosivieri](https://www.linkedin.com/in/leonardo-sivieri/)
+- Website: [leonardosivieri.it](https://leonardosivieri.it)
+- LinkedIn: [leonardo-sivieri](https://www.linkedin.com/in/leonardo-sivieri/)
 - Email: [sivieri.leonardo@gmail.com](mailto:sivieri.leonardo@gmail.com)
