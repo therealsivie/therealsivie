@@ -4,7 +4,7 @@ Senior software engineer based in Brescia, Italy, with eight years of building w
 
 Currently at **One AM**, building B2B products on Symfony and Vue 3/TypeScript and owning them from the first conversation with the client to release, several of them on my own. Python covers the jobs PHP is not the right tool for, such as data processing, automation scripts and integrations with external systems. Alongside that, I work on the internal bundles those products share. Code that several products depend on has to stay small, documented and hard to misuse: every shortcut in a shared bundle is a shortcut in all of them at once.
 
-Before that, seven years at **Servonet**, starting as an intern and building business applications in PHP/Laravel, with Python for data handling.
+Before that, seven years at **Servonet**, starting as an intern and building business applications in PHP/Laravel and Symfony with Twig, with Python for data handling.
 
 Studying for an MSc in Computer Engineering at **Università degli Studi di Brescia**, alongside full-time work.
 
